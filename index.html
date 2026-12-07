@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff5f7">
+<title>A Little Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✿</span><span>✦</span><span>♡</span></div>
+<main class="site-shell">
+  <div class="topline"><span class="tiny-heart">✦</span> A LITTLE SURPRISE FOR YOU <span class="tiny-heart">✦</span></div>
+  <div class="progress"><span id="progressBar"></span></div>
+
+  <section class="screen active" id="screen-gift">
+    <div class="eyebrow">pssst… your birthday delivery has arrived</div>
+    <div class="gift-stage">
+      <div class="gift-box"><div class="gift-lid"></div><div class="gift-body"><i></i></div><div class="gift-bow">♡</div></div>
+      <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">♡</span>
+    </div>
+    <div class="stage-gif"><img data-gif="https://media.tenor.com/KvwRzYnJpFkAAAAj/tkthao219-bubududu.gif" alt="Welcome GIF"><span>ADD YOUR GIF<small>WELCOME GIF</small></span></div>
+    <h1>PLS ACCEPT THIS GIFT</h1><p class="subtext">It's small, slightly silly, and made especially for you.</p>
+    <div class="actions"><button class="btn primary" data-next="penguins">OKAY, SHOW ME!</button><button class="btn soft" id="noButton">NO 🙈</button></div>
+    <p class="micro" id="noHint">(a tiny surprise prepared just for you)</p>
+  </section>
+
+  <section class="screen" id="screen-no">
+    <div class="eyebrow">EXCUSE ME?! THAT WAS UNEXPECTED</div>
+    <div class="stage-gif reaction-gif"><img data-gif="https://media.tenor.com/b7K5lETTv58AAAAj/bubu-dudu-sseeyall.gif" alt="Funny no button reaction GIF"><span>😳<small>NO REACTION GIF</small></span></div>
+    <h1>WAIT… YOU CLICKED NO?!</h1><p class="subtext">Your decision has been reviewed. A tiny complaint has been filed.</p>
+    <div class="actions"><button class="btn primary" data-next="gift">OKAY OKAY, GO BACK 😭</button><button class="btn soft" data-next="penguins">FINE, I'LL ACCEPT</button></div>
+  </section>
+
+  <section class="screen" id="screen-penguins">
+    <div class="eyebrow">a very serious scientific decision</div><h1>Pick your favourite</h1><p class="subtext">Choose your tiny birthday sidekick.</p>
+    <div class="penguin-options">
+      <button class="penguin-card" data-next="birthday"><span class="character-gif-slot"><img data-gif="https://media.tenor.com/n4_CtLWXTSMAAAAj/bubu-dudu-sseeyall.gif" alt="Giggle GIF"><small>ADD YOUR GIF</small></span><strong>Giggle</strong><small>professional silly goose</small></button>
+      <button class="penguin-card" data-next="birthday"><span class="character-gif-slot"><img data-gif="https://media.tenor.com/7q58ridKYRsAAAAi/bubududu-panda.gif" alt="Waddle GIF"><small>ADD YOUR GIF</small></span><strong>Waddle</strong><small>certified good egg</small></button>
+      <button class="penguin-card" data-next="birthday"><span class="character-gif-slot"><img data-gif="https://media.tenor.com/yODXjmuI-hoAAAAi/tkthao219-bubududu.gif" alt="Pickle GIF"><small>ADD YOUR GIF</small></span><strong>Pickle</strong><small>chaos coordinator</small></button>
+    </div>
+    <div class="stage-gif"><img data-gif="https://media.tenor.com/0JWcKoeZ3kkAAAAj/bubu-bubu-dudu.gif" alt="Selection GIF"><span>ADD YOUR GIF<small>SELECTION GIF</small></span></div>
+    <p class="micro">choose wisely. they are easily impressed.</p>
+  </section>
+
+  <section class="screen" id="screen-birthday">
+    <div class="confetti-layer" id="confetti"></div><div class="eyebrow">today's main character: YOU</div>
+    <h1 class="birthday-title">HAPPY <span>♡</span><br> BIRTHDAY!</h1>
+    <div class="cake-wrap"><div class="cake"><div class="icing"></div><div class="cake-face">☺</div><div class="cake-base"></div><div class="candle"><i></i></div></div><span class="cake-star a">✦</span><span class="cake-star b">♡</span></div>
+    <div class="stage-gif"><img data-gif="https://media.tenor.com/vroVodINV0EAAAAi/tkthao219-bubududu.gif" alt="Birthday celebration GIF"><span>🎂<small>BIRTHDAY GIF</small></span></div>
+    <p class="subtext">May your day be full of cake, laughter,<br>good surprises and absolutely zero stress.</p>
+    <button class="btn primary" data-next="letter">OPEN YOUR FRIENDSHIP NOTE ✉</button>
+  </section>
+
+  <section class="screen" id="screen-letter">
+    <div class="eyebrow">a little note for a very good human</div>
+    <div class="stage-gif small-stage"><img data-gif="https://media.tenor.com/nSO0F37SSFUAAAAi/bubu-dudu-sseeyall.gif" alt="Friendship note GIF"><span>💌<small>NOTE GIF</small></span></div>
+    <div class="letter-card"><div class="letter-stamp">✦</div><h2>Happiest 24th Birthday Manasvi (✿◠‿◠)</h2>
+    <p>
+
+Sabse pehle toh I wish ki tumhari life mein hamesha khushiyan rahein tum jo bhi chaho wo achieve karo aur tumhare face pe yeh smile hamesha bani rahe
+mujhe pata hai ki main apni feelings ko ache se express noi kar pata na hi mujhe hamesha samajh aata hai ki jab tum upset hoti ho toh tumhe kaise console karun ya kya bolu Kabhi kabhi mere paas words hi nahi hote but i hope tum kabhi meri is baat se aisa mat sochna ki mujhe tumhari care nhi hain tum mere liye genuinely bahut special ho aur tumhari friendship meri life mein kafi mahatwa rakhti hai sayd main har baar bata nhi pata but mai sach me humare bond ki value karta hu main bas chahta hoon ki tum life mein hamesha khush raho, apna dreams poora karo khud par believe rakho thnx you meri life ka ek itna beautiful part banne ke liye Tumhare sath share ki hui choti si choti memories bhi mere liye bhut special hain
+I hope humari friendship aage bhi aise hi bani rahe time badle situation badle par jo respect aur care humare bich hai wo kabhi na badle
+Enjoy your 24th birthday to the fullest. You deserve so many beautiful things in life.
+Once again, happiest birthday! Stay happy, stay blessed and keep shining. </p>
+    <p class="signature">Your partner in random nonsense,<br>Your favourite troublemaker ✨</p><div class="letter-doodle">✦ ✿ ✦</div></div>
+    <button class="btn primary" data-next="timeline">TAKE A WALK DOWN MEMORY LANE ✦</button>
+  </section>
+
+  <section class="screen timeline-screen" id="screen-timeline">
+    <div class="eyebrow">10 little chapters of our friendship</div><h1>Our little timeline ✨</h1>
+    <p class="subtext">A few moments, a lot of laughs, and a friendship full of stories.</p>
+    <div class="timeline-track"><article class="timeline-card left">
+      <div class="timeline-gif-slot left-gif"><img data-gif="https://media1.tenor.com/m/uhn7cntHGA0AAAAd/i-remember-i-love-you.gif" alt="Timeline memory 1 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 01</span><h2>The first hello, 7th august 2025 (Bunny and Turtle)</h2><p>Toh wo pehla din jab hum mile the uss din aisa laga ki ekdum random sa bacha with excited and joyful with happy and smile musse baat kar rha aur mujhe tumhare sabse best ye emojis lagte the haha ye wale (┬┬﹏┬┬) idk why but whenever you send this it bring smile on my face at the same time and i always smile when you share your regula stories and also talk on some specific topics and i still remember ye wo time tha jab syd hum log 1-2 hafte baat kiye uske baad tum masters ke liye college chal gyi humari bhut sari baate hui wo time bhi jab Ac ki wajah se tumhara bedsheet damp ho jata tha aur uss time tumhe manage karne me issue aa raha tha achank se city change , log change, ek nayi life ki taraf charo aur naye log naye dreems ye sab aur i m proud that you stay strong on that time. </p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      
+    </article>
+<article class="timeline-card right">
+      
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 02</span><h2>The Day I saw you</h2><p>Ok Ok ye bhi ek story hai mere 3-4 bar rone ke baad mai tumhe dekh paya haha and i think merko thoda blurry blurry image yaad hai tum suit me thi wo syd red aur thoda orange ka mix tha aur hum log regular baate karne lage the mai normally raat ko so jata tha but tumse baat karna mujhe itna interesting lagta tha ki mai tumhara wait raat ko karta tha haha hum log ne bhut kuch share kiya tha aur mujhe humesha lagta tha ki tum humesha khus rehti ho phir karib 3 hafte baad hum log snap me add hue mai bhut khus hua tumse dosti kar ke... hum log ne continusoly syd 1 mahine baat hua phir kuch cheejo se humari baat kam ho gyi (┬┬﹏┬┬)</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      <div class="timeline-gif-slot right-gif"><img data-gif="https://media1.tenor.com/m/-w_zt0rooo0AAAAC/pengu-pudgy.gif" alt="Timeline memory 2 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+    </article>
+<article class="timeline-card left">
+      <div class="timeline-gif-slot left-gif"><img data-gif="https://media1.tenor.com/m/JFt0K94r1n8AAAAC/alert-ape.gif" alt="Timeline memory 3 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 03</span><h2>Sad</h2><p>hum log ki baate kam hone lagi phir november , december se hum log phir se ache se baat karne lage </p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      
+    </article>
+<article class="timeline-card right">
+      
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 04</span><h2>My birthday</h2><p>So ye story hai mere birthday wale din ka jis din tumne syd dusri baar ye call tha toh ye dursri baar hum log ne call pe baat kiya aur mujhe thoda alag laga mujhe tumse baat kar ke idk kyu aisa laga ki tum toh bolti bhi cute ho tumhari toh harqate bhi cute hain haha cute ho tum (✿◠‿◠) phir uske baad se hum log ki daily baate chalu ho gyi aur baate karte karte maine bhut kuch tumse sikha , bich me humare nok jhok bhi hue par mai bus humesha iss cheej se darta tha ki kahi mai apni ki gyi galti se tumhe kho naa du , hum log ne syd call pe countless hours me baat kiye mere liye wo sare moment beautyful hai tumhari presence se le kar sab mere liye important hai mujhe tab reaslise hua.</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      <div class="timeline-gif-slot right-gif"><img data-gif="https://media1.tenor.com/m/Y1wUB22doZ0AAAAd/long-distance-text.gif" alt="Timeline memory 4 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+    </article>
+<article class="timeline-card left">
+      <div class="timeline-gif-slot left-gif"><img data-gif="https://media1.tenor.com/m/tMM11HqLnQgAAAAC/cat-cat-meme.gif" alt="Timeline memory 5 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 05</span><h2>Research time</h2><p>phir aata hai ek time jab tum drdo me internship karne gyi, aur mujhe abhi bhi tumpe proud hai ki tumne waha khud ki research bhi ki (〜￣▽￣)〜 wo bhi 2 mahine ke internship me tumne waha bhut kuch sikha phir tumhe syd research ka profession jada behtrin laga aur tumne mindwandring pe research kiya jisme tumne mujhe ideas share kiya aur humne wo experiment bnaya aur finally tumhara research ache se ho gya mai uss time excited that thoda new new cheej dekhne me haha humne sath project me kaam bhi kiya </p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      
+    </article>
+<article class="timeline-card right">
+      
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 06</span><h2>Number....(19 june 2026)</h2><p>haha ye din tha jab mai tumse call pe hi tha aur mera phone side me toh tumne mujhe Whatsapp me Hi msg kiya aur maine dekha nhi q ki mai tumhare sath call pe tha , phir jab maine hi msg dekha wp pe maine pehle profile dekha wo cute sa profile tha (～￣▽￣)～ maine phir usme naam dekh liya tha manasvi kar ke i was so happy on that day haha i send you billu gif handup kar ke and you send me one gif "are aap bhi na" haha that day i was so happy q ki ab hum metro me aaram se baat kar skte the hehe.. aur tumne aunty ko bhi bta diya tha mere bare me wo bhi aise introduction kiya mera machi wala dost hain (┬┬﹏┬┬) aunty abhi tak merko machi wala samjhti hongi. </p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      <div class="timeline-gif-slot right-gif"><img data-gif="https://media.tenor.com/YB6WoLy0pWUAAAAi/canigetyournumber-getyournumber.gif" alt="Timeline memory 6 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+    </article>
+<article class="timeline-card left">
+      <div class="timeline-gif-slot left-gif"><img data-gif="https://media.tenor.com/eJKm48OLUa0AAAAi/pat-pat-caress.gif" alt="Timeline memory 7 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 07</span><h2>happiness</h2><p>Sayad hum log ne bhut sare happy moments enjoy kiye aur mai humesha wish karta hu tum life me acha karo , tum internship ke baad didi ke ghar aa gyi ab usme bhi i think 2-3 week me tumne hostel le liye jisme tumhe dusri aur tisri dono roommate weirdo mile (┬┬﹏┬┬) , but tumne sab ache se handle kiya , aur at the end me tumhari happiness matter karti hai mai chahta hu tum humesha khus raho , successful ho taki tumhare paiso se hum log momos khaye haha </p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      
+    </article>
+<article class="timeline-card right">
+      
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 08</span><h2>Garbha day</h2><p>First time tumhe videocall me dekha you lookkk gorgeous , fabulous, beautyful idk i just want ki just time yha ruk jaye haha , I wish mai tumhare sath garbha khelne jaa saku (✿◠‿◠)</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      <div class="timeline-gif-slot right-gif"><img data-gif="https://media1.tenor.com/m/rU4ZYzsn9isAAAAC/gharba-time.gif" alt="Timeline memory 8 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+    </article>
+<article class="timeline-card left">
+      <div class="timeline-gif-slot left-gif"><img data-gif="https://media.tenor.com/rTBbKXP7y4cAAAAi/mimibubu.gif" alt="Timeline memory 9 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 09</span><h2>Diwali aur aaj ka din(29 nov 2026)</h2><p>So diwali ke din hum dono ne diwali ache se manai hum log ne baate share ki aur aaj ka din hain 29 november aur ye website ko mai 2 din se bna raha i mean haha over all editing , gif selecting and text dalne me, mera ek msg future self ko hain , humari dosti humeaha bani rahe , tum musse parsan hona toh kut dena par hum bus humesha sath rahe , tum apni life me acha karo , mai bhi apni life me acha karu , aur next year hum dono job me lag jaye dher sara paisa kamaye aur sham ko sath me thusne nikal jaye haha wish you happy birthday My best friend bunny, manasvi , muskan , bunniii...(～￣▽￣)～</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      
+    </article>
+<article class="timeline-card right">
+      
+      <div class="timeline-copy"><span class="timeline-date">CHAPTER 10</span><h2>Turning to 24 , Happy birthday Ice princess</h2><p>Today is your Birthday, I wish you Happy birthday Manasvi (mujhe ache se timeline toh banana nhi aata but ye mera first time hai)</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      <div class="timeline-gif-slot right-gif"><img data-gif="https://media1.tenor.com/m/tHHALhP_kIQAAAAd/birthday-princess-birthday.gif" alt="Timeline memory 10 GIF"><span>ADD YOUR GIF<small>YOUR GIF GOES HERE</small></span></div>
+    </article></div>
+    <div class="actions"><button class="btn soft" data-next="letter">BACK TO NOTE</button><button class="btn primary" data-next="videos">CONTINUE ✦</button></div>
+  </section>
+
+  <section class="screen videos-screen" id="screen-videos">
+    <div class="eyebrow">a few moving memories</div><h1>Our little videos 🎬</h1>
+    <p class="subtext">Press play and relive a few of our moments.</p>
+    <div class="video-list">
+
+      <article class="video-card">
+        <div class="video-frame"><span class="video-empty">🎬<small>ADD YOUR VIDEO 1</small></span>
+          <video controls playsinline preload="metadata"><source src="video1.mp4" type="video/mp4"></video></div>
+        <div class="video-copy"><span class="timeline-date">VIDEO 01</span><h2>Video title one</h2><p>Write your caption for the first video here.</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame"><span class="video-empty">🎬<small>ADD YOUR VIDEO 2</small></span>
+          <video controls playsinline preload="metadata"><source src="video2.mp4" type="video/mp4"></video></div>
+        <div class="video-copy"><span class="timeline-date">VIDEO 02</span><h2>Video title two</h2><p>Write your caption for the second video here.</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame"><span class="video-empty">🎬<small>ADD YOUR VIDEO 3</small></span>
+          <video controls playsinline preload="metadata"><source src="video3.mp4" type="video/mp4"></video></div>
+        <div class="video-copy"><span class="timeline-date">VIDEO 03</span><h2>Video title three</h2><p>Write your caption for the third video here.</p><span class="memory-doodle">✦ ♡ ✿</span></div>
+      </article>
+
+    </div>
+    <article class="audio-card">
+      <span class="timeline-date">AUDIO 01</span>
+      <h2>Audio title here</h2>
+      <p>Write your caption for the audio message here.</p>
+      <div class="audio-player"><span class="audio-empty">🎧 ADD YOUR AUDIO</span>
+        <audio controls preload="metadata"><source src="audio1.mp3" type="audio/mpeg"></audio></div>
+      <a class="btn soft audio-download" id="audioDownload" href="audio1.mp3" download="audio1.mp3">⬇ DOWNLOAD AUDIO</a>
+      <span class="memory-doodle">✦ ♡ ✿</span>
+    </article>
+    <div class="actions"><button class="btn soft" data-next="timeline">BACK TO TIMELINE</button><button class="btn primary" data-next="question">CONTINUE ✦</button></div>
+  </section>
+
+  <section class="screen" id="screen-question">
+    <div class="eyebrow">important birthday feedback form</div>
+    <div class="stage-gif small-stage"><img data-gif="https://media.tenor.com/AJoj_bRn1j8AAAAi/you-are-a-pig-hmmm.gif" alt="Thinking GIF"><span>🤔<small>THINKING GIF</small></span></div>
+    <h1>Was this surprise<br>at least a little cute?</h1><p class="subtext">Please rate this little surprise.</p>
+    <div class="actions"><button class="btn primary" data-next="final">YES, VERY CUTE!</button><button class="btn soft" id="okayButton">IT WAS OKAY</button></div><p class="micro" id="tryHint">waiting for your performance review</p>
+  </section>
+
+  <section class="screen final-screen" id="screen-final">
+    <div class="eyebrow">and before this little surprise wraps up…</div>
+    <div class="stage-gif"><img data-gif="https://media.tenor.com/EJTviDL50dsAAAAi/bunny-hug-sad-bunny.gif" alt="Final friendship GIF"><span>ADD YOUR GIF<small>FINAL GIF</small></span></div>
+    <h1 class="love-title">YOU'RE ONE<br><span>OF A KIND!</span></h1>
+    <p class="subtext final-message">Thanks for being my favourite kind of chaos.<br>Never change (unless it's your terrible playlist).</p>
+    
+    <h2 class="miss-you">BEST HUMAN. 10/10 FRIEND.</h2><p class="micro">Here's to more laughs, memories & questionable decisions ✨</p>
+    <button class="btn soft" id="restart">REPLAY THE SURPRISE ↻</button>
+  </section>
+  <footer>made with ✦ and friendship</footer>
+</main>
+<button class="music-button" id="musicButton" aria-label="Play Happy Birthday song">♫ PLAY BIRTHDAY SONG</button>
+<script src="script.js"></script>
+</body></html>
